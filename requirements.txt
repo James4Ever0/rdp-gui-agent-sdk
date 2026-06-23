@@ -1,0 +1,4 @@
+aardwolf
+Pillow
+numpy
+opencv-python
